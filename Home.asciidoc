@@ -1,0 +1,20 @@
+= My Documentation with Fixed TOC
+Vishal Bhatia
+:toc: left
+:toclevels: 1
+:sectnums:
+:stylesheet: custom.css
+:toc-title: Navigation
+
+== Introduction
+Welcome to this documentation! Click on the sections in the **left panel** to navigate.
+
+== Section 1
+This is the content of **Section 1**.
+
+== Section 2
+Here is some information about **Section 2**.
+
+== Section 3
+You are now viewing **Section 3**.
+

@@ -1,20 +1,35 @@
-= My Documentation with Fixed TOC
+[role="toc-style"]
+= My Wiki Documentation
 Vishal Bhatia
 :toc: left
-:toclevels: 1
+:toclevels: 2
 :sectnums:
-:stylesheet: custom.css
-:toc-title: Navigation
 
 == Introduction
-Welcome to this documentation! Click on the sections in the **left panel** to navigate.
+Welcome to this GitHub Wiki documentation.
 
 == Section 1
-This is the content of **Section 1**.
+Information about **Section 1**.
 
 == Section 2
-Here is some information about **Section 2**.
+Details about **Section 2**.
 
 == Section 3
-You are now viewing **Section 3**.
+More content about **Section 3**.
 
+++++
+<style>
+#toc.toc2 {
+    background: #333; /* Dark grey background */
+    padding: 10px;
+    color: white;
+}
+#toc.toc2 a {
+    color: #ddd;
+}
+#toc.toc2 a:hover {
+    color: white;
+    background: #555;
+}
+</style>
+++++
